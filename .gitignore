@@ -1,0 +1,53 @@
+﻿# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+.ipynb_checkpoints/
+
+# Virtual environments and local Python tooling
+.venv/
+venv/
+env/
+ENV/
+.python-version
+pip-wheel-metadata/
+
+# Test, coverage, and build artifacts
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+dist/
+build/
+site/
+*.egg-info/
+.eggs/
+*.egg
+
+# Logs and runtime output
+*.log
+logs/
+
+# Local environment files
+.env
+.env.*
+
+# IDE and editor settings
+.idea/
+.vscode/
+*.code-workspace
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project assets
+# Do not ignore MediaPipe task files here. The application depends on
+# assets/models/hand_landmarker.task at runtime.
